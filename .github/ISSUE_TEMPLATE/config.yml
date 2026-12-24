@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/fabwaseem/themeloom/security
+    about: Please report it privately there, not in an issue.
+  - name: User guide
+    url: https://github.com/fabwaseem/themeloom/blob/main/docs/USER_GUIDE.md
+    about: How each part of the app works.

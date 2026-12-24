@@ -1,0 +1,46 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Themeloom",
+  "version": "0.1.0",
+  "identifier": "com.themeloom.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm pdfium && pnpm dev",
+    "devUrl": "http://localhost:1441",
+    "beforeBuildCommand": "pnpm pdfium && pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Themeloom",
+        "width": 1360,
+        "height": 860,
+        "minWidth": 960,
+        "minHeight": 620,
+        "decorations": false,
+        "shadow": true,
+        "visible": false,
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: http://loom.localhost loom:; media-src http://loom.localhost loom: blob:; connect-src 'self' ipc: http://ipc.localhost http://loom.localhost loom:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "devCsp": "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: http://loom.localhost loom:; media-src http://loom.localhost loom: blob:; connect-src 'self' ipc: http://ipc.localhost http://loom.localhost loom: ws://localhost:1441",
+      "dangerousDisableAssetCspModification": ["style-src"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "licenseFile": "../LICENSE",
+    "publisher": "Waseem Anjum",
+    "homepage": "https://fabwaseem.com/",
+    "license": "AGPL-3.0-only",
+    "category": "Education",
+    "shortDescription": "Qualitative research analysis",
+    "copyright": "Copyright © 2026 Waseem Anjum",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "resources": { "resources/NOTICES.txt": "NOTICES.txt", "../LICENSE": "LICENSE.txt", "resources/pdfium/LICENSE.txt": "pdfium/LICENSE.txt" }
+  },
+  "plugins": { "updater": { "pubkey": "", "endpoints": [] } }
+}

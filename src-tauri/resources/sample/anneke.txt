@@ -1,0 +1,24 @@
+Interviewer: Anneke, you keep the books and the keys. What does that involve?
+Anneke: <rl>Insurance, the fire inspection, the list of who has had the first aid course.</rl> <sp>The rent, which was a handshake for nine years and is now a contract of fourteen pages.</sp> Nobody joins a repair café to read fourteen pages, so that is me.
+Interviewer: How did you become that person?
+Anneke: <ro>I was a school secretary. I walked in with a broken iron and within a month I had the keys.</ro> <ro>I noticed that later. The men got the soldering irons and I got the folder.</ro>
+Interviewer: Did you say something about it?
+Anneke: <ct>I said, I would like to learn soldering. And there was a pause.</ct> <ct>That is what the business with the good soldering station was about, whatever Joris has told you.</ct> <sk>I burned my thumb twice and I can do it now. It is not difficult. They had kept that a secret.</sk>
+Interviewer: How did it feel, the first time it worked?
+Anneke: <fr><pd>A small silver bead, perfectly round. I showed it to my grandson on the phone and he said, Oma, that is a dot. Yes, I said. My dot.</pd></fr>
+Interviewer: What does the café cost to run?
+Anneke: <sp>Two hundred and ten a month for the cellar, and it will be five hundred in the library.</sp> <tl>Then parts, tea, and a drill that disappears every year.</tl> <mn>The jar brings in ninety on a good day. People put in what they saved, or what they feel, and those are different numbers.</mn>
+Interviewer: Who comes?
+Anneke: <mn>At the end of the month it is people who need the thing. At the beginning of the month it is people who love the thing.</mn> <mm>I had a boy with his father's razor. He does not shave yet.</mm>
+Interviewer: How do you find new volunteers?
+Anneke: <rc>Badly. We had a table at the market with a sign that said, can you repair? Everyone said no and walked on.</rc> <rc>Then Marta changed the sign to, do you own a screwdriver? Six people in one morning.</rc>
+Interviewer: That is a clever change.
+Anneke: <te>It is what we do at the tables too. Never ask people whether they can. Give them the screwdriver and let them find out.</te>
+Interviewer: And do they stay?
+Anneke: <bl>Two of the six stayed. The ones who got a job on the first day.</bl> <bo>The others stood around being nice, and being nice for three hours is tiring.</bo>
+Interviewer: What are you afraid of losing in the move to the library?
+Anneke: <sp>The dirt. You can spill in a cellar.</sp> <rl>In the library there is a carpet, and the children's corner needs a certificate.</rl> <ch>Milan cannot drop screws on a plate in a library.</ch>
+Interviewer: But you are in favour of it.
+Anneke: <sp>I have seen the damp in that wall. I am in favour of a room that will still exist.</sp> <ct>Some of them think I am selling the soul of the place. I am only reading the contract.</ct>
+Interviewer: Do you get thanked?
+Anneke: <bl>At New Year they gave me a key made of chocolate.</bl> <bo>I went home and slept for eleven hours. It was a lovely key.</bo>

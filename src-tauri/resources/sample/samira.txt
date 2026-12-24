@@ -1,0 +1,24 @@
+Interviewer: Samira, you are the youngest volunteer. How did you hear about it?
+Samira: <mn>I had no money, that is how. My laptop hinge broke in the week before my exams and the shop wanted a hundred and eighty euros.</mn> <mn>My rent was four hundred. So a friend said there is a cellar where old people fix things.</mn>
+Interviewer: And did they fix it?
+Samira: <sk>They did not know laptops! So we watched a video together, me and Joris, with his glasses pushed up like this.</sk> <fr><pd>We did it with a piece of a bicycle spoke. It still works. I am typing my thesis on it.</pd></fr>
+Interviewer: So you taught each other.
+Samira: <te>That is what I tell people. He knows what metal wants and I know how to search.</te> <bl>I came once for a hinge and I stayed because someone saved me a chair the next time.</bl>
+Interviewer: What do you repair now?
+Samira: Phones, laptops, a lot of game controllers. <ch>Kids bring controllers and pretend it is for a brother.</ch> <dz>Phones make me furious. There is a screw with five points that exists only so that you do not own the right screwdriver.</dz>
+Interviewer: You say furious.
+Samira: <dz><ws>Because it is a decision. A person in an office decided that my grandmother should not change a battery.</ws></dz> <ws>And then the same company sends you an email about the planet.</ws>
+Interviewer: How is it to be the youngest?
+Samira: <bl>Mostly lovely. They feed me.</bl> <ro>Sometimes a visitor looks past me and asks when the repair man is coming. Marta says, she is the repair man, and goes on sewing.</ro>
+Interviewer: How do you deal with that?
+Samira: <ro>In the beginning I was extra careful, extra polite. Now I hold up the phone and say, do you want it to work or do you want a beard?</ro>
+Interviewer: Laughs. And within the group?
+Samira: <ct>There is a thing with explaining.</ct> <ct>One man explained to me what a resistor is. I study electrical engineering. I let him finish because he was happy.</ct> <pt>But I should not have to have that much patience every Saturday.</pt>
+Interviewer: What keeps you coming on a Saturday morning?
+Samira: <ln>I moved here from Rabat and in the first year I spoke to the cashier and to my mother on the phone.</ln> <ln><tk>In the cellar I do not have to explain why I am there. I am there because the thing is broken.</tk></ln>
+Interviewer: Do you think about taking over some of the organising?
+Samira: <rc>They look at me when Joris coughs, yes.</rc> <bo>I have a thesis and a job at a bakery that starts at four. If I say yes I will do it badly, and if I say no it is on me that it ends.</bo> <bo>That is not a fair question to put to someone who came for a hinge.</bo>
+Interviewer: What would make it possible?
+Samira: <rc>If it was a team of four and not one hero. The café is built around heroes. Heroes get tired and move to Utrecht.</rc> <tl>And a parts budget, so I do not pay for screens and wait for coins in a jar.</tl>
+Interviewer: Anything else you want on the record?
+Samira: <mm>A woman brought a phone with a cracked screen, and she did not care about the phone. There were voice messages on it from her son. </mm><mm>We got it to turn on for eleven minutes. She held it to her ear, and we all very quietly looked for something to do.</mm>

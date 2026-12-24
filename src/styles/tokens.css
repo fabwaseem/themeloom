@@ -1,0 +1,54 @@
+/* SPDX-License-Identifier: AGPL-3.0-only
+ * Copyright (C) 2026 Waseem Anjum */
+/* The tools are undyed. Only codes carry colour. See DESIGN.md. */
+:root {
+  color-scheme: light;
+  --frame: #d3d0c4;
+  --panel: #e4e2d8;
+  --sheet: #f3f2ec;
+  --raised: #faf9f5;
+  --ink: #262522;
+  --ink-2: #4c4a42;
+  --ink-3: #5a574d;
+  --line: #c3bfb1;
+  --line-2: #8f8a7b;
+  --hover: #d8d5c8;
+  --press: #c9c5b6;
+  --thread: #262522;
+  --on-thread: #f6f4ec;
+  --fault: #94301f;
+  --fault-wash: #f0ddd5;
+  --select: #cfc9b4;
+  --warp: #cbc7b9;
+  --shade: 46%;
+  --weave-a: rgb(255 255 255 / 0.28);
+  --weave-b: rgb(60 55 40 / 0.07);
+  --shadow: 0 1px 2px rgb(50 45 30 / 0.12), 0 10px 28px -6px rgb(50 45 30 / 0.28);
+  --serif: "Newsreader Variable", Georgia, serif;
+  --sans: "Figtree Variable", "Segoe UI", sans-serif;
+  --out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --frame: #1b1a18;
+  --panel: #262522;
+  --sheet: #201f1d;
+  --raised: #302e2a;
+  --ink: #e6e2d6;
+  --ink-2: #b9b4a6;
+  --ink-3: #a5a092;
+  --line: #3b3934;
+  --line-2: #6d695e;
+  --hover: #35332e;
+  --press: #403e38;
+  --thread: #e6e2d6;
+  --on-thread: #201f1d;
+  --fault: #f0a08e;
+  --fault-wash: #43251f;
+  --select: #4d4a3f;
+  --warp: #39372f;
+  --shade: 34%;
+  --weave-a: rgb(255 255 255 / 0.028);
+  --weave-b: rgb(0 0 0 / 0.2);
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 12px 32px -6px rgb(0 0 0 / 0.6);
+}

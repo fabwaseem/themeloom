@@ -1,0 +1,33 @@
+# Built or downloaded
+node_modules/
+dist/
+target/
+/release/
+.cargo/
+src-tauri/gen/
+src-tauri/resources/pdfium/*
+!src-tauri/resources/pdfium/LICENSE.txt
+
+# Tests
+.fixtures/
+test-results/
+coverage/
+
+# Never published
+.internal/
+.keys/
+.claude/
+.impeccable/
+*.pem
+*.key
+*.pfx
+.env*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.log
+
+# Systems
+.DS_Store
+Thumbs.db
