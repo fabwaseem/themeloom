@@ -24,8 +24,8 @@ importers:
         specifier: ^6.44.4
         version: 6.44.4
       '@fontsource-variable/figtree':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource-variable/newsreader':
         specifier: ^5.3.1
         version: 5.3.1
@@ -227,8 +227,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/figtree@5.3.1':
-    resolution: {integrity: sha512-TIXA8zIYPrUg5Vk3dNvKxRcQdUxx8rXs4UWPg6/YCb1C5WhxQjsVc9KUMRAtyjiD1+Q7MZi13/34AbGTJWkiLw==}
+  '@fontsource-variable/figtree@6.0.0':
+    resolution: {integrity: sha512-fJjZUuNjKa3b/zyJzZC6+47M28sVtfJbaQjHziDSazPwhd+YpV9M967ygkPwVSvm6KHoZWBLG1aOruprrYh2Iw==}
 
   '@fontsource-variable/newsreader@5.3.1':
     resolution: {integrity: sha512-4Q0C5ZKVhL2s6H89ZGsbqdSkA7mc4mcbjw1281TLggSU5ukNrCmF4Ut+4FQmirV/uXzqJ8bw68oe6xRs+tDf3A==}
@@ -1248,7 +1248,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/figtree@5.3.1': {}
+  '@fontsource-variable/figtree@6.0.0': {}
 
   '@fontsource-variable/newsreader@5.3.1': {}
 
